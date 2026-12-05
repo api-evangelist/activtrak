@@ -1,0 +1,114 @@
+# Pricing transcribed from the provider's own page — see provenance. Numbers are quoted, not derived.
+generated: '2026-10-28'
+method: searched
+source: https://www.activtrak.com/pricing/
+sources:
+- https://www.activtrak.com/pricing/
+provenance:
+  tool: engine/economics/harvest_pricing.py
+  run: 20261028T161713
+  grounding: every price_text was found verbatim in the fetched page text
+audience: business-product
+pricing_basis: per-seat
+delivery:
+  delivery: managed
+  method: page
+  read: '2026-10-28'
+published: true
+note: Per-worker monthly pricing billed annually; bundle discount 'save 30%' mentioned; AI Insights add-on
+  $4/worker/month.
+plan_count: 6
+currency: USD
+plans:
+- name: Work Activity Tracking
+  price_text: $10 worker/month billed annually
+  price: 10
+  currency: USD
+  period: month
+  unit: worker
+  included_quota: Automatic time tracking; Real-time visibility; Break time identification; Attendance
+    & schedule adherence; App & website usage; Compliance alarms
+- name: Workforce Management
+  price_text: $15 worker/month billed annually
+  price: 15
+  currency: USD
+  period: month
+  unit: worker
+  included_quota: Workforce utilization & financial loss; schedule adherence reporting; Work Advisor
+  overage: Add AI Insights (+$4/worker/month)
+- name: Productivity Optimization
+  price_text: $17 worker/month billed annually
+  price: 17
+  currency: USD
+  period: month
+  unit: worker
+  included_quota: Organization productivity insights & trends; capacity & headcount planning; Work Advisor
+  overage: Add AI Insights (+$4/worker/month)
+- name: Workflow
+  price_text: $21 worker/month billed annually
+  price: 21
+  currency: USD
+  period: month
+  unit: worker
+  included_quota: Work pattern & task discovery; opportunity identification; impact measurement
+- name: Free
+  price_text: Free
+  period: none
+- name: Custom setup or enterprise plan
+  price_text: Schedule a consultation
+  period: none
+  included_quota: Multi-year and volume discounts available.
+x-canonical:
+  generated: '2026-12-04'
+  vocabulary: engine/economics/plans-canonical.yml
+  models:
+  - hybrid
+  units:
+  - compute
+  plans:
+  - name: Work Activity Tracking
+    access: other
+    model: hybrid
+    model_how: derived
+    units:
+    - compute
+    periods:
+    - month
+  - name: Workforce Management
+    access: other
+    model: hybrid
+    model_how: derived
+    units:
+    - compute
+    periods:
+    - month
+  - name: Productivity Optimization
+    access: other
+    model: hybrid
+    model_how: derived
+    units:
+    - compute
+    periods:
+    - month
+  - name: Workflow
+    access: other
+    model: hybrid
+    model_how: derived
+    units:
+    - compute
+    periods:
+    - month
+  - name: Free
+    access: other
+    model: unstated
+    model_how: derived
+    units: []
+    periods:
+    - none
+  - name: Custom setup or enterprise plan
+    access: other
+    model: unstated
+    model_how: derived
+    units: []
+    periods:
+    - none
